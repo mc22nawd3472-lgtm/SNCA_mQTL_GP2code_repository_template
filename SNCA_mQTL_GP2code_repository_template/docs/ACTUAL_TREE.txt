@@ -1,0 +1,51 @@
+SNCA_mQTL_GP2code_repository_template/
+├── .github/
+│   └── workflows/
+│       └── lint.yml
+├── data/
+│   ├── external/
+│   │   └── .gitkeep
+│   ├── interim/
+│   │   └── .gitkeep
+│   ├── processed/
+│   │   └── .gitkeep
+│   ├── raw/
+│   │   └── .gitkeep
+│   └── README.md
+├── docs/
+│   ├── ACTUAL_TREE.txt
+│   ├── analysis_overview.md
+│   ├── data_access.md
+│   ├── file_manifest.md
+│   ├── repository_tree.md
+│   └── results_dictionary.md
+├── notebooks/
+│   ├── 01_SNCA_mQTL_candidate_followup.ipynb
+│   └── README.md
+├── qc/
+│   ├── README.md
+│   └── variant_qc_plan.md
+├── redcap/
+│   └── README.md
+├── results/
+│   ├── figures/
+│   │   └── .gitkeep
+│   ├── tables/
+│   │   └── .gitkeep
+│   └── README.md
+├── scripts/
+│   ├── config_template.py
+│   ├── README.md
+│   ├── run_plink_extract_mqtl.sh
+│   └── snca_mqtl_utils.py
+├── sops/
+│   ├── SOP_data_handling.md
+│   └── SOP_reproducible_analysis.md
+├── .gitignore
+├── CITATION.cff
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── environment.yml
+├── LICENSE
+├── README.md
+└── requirements.txt

@@ -1,0 +1,15 @@
+name: snca-mqtl-gp2
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.9
+  - jupyterlab
+  - notebook
+  - pandas>=1.5
+  - numpy>=1.23
+  - statsmodels>=0.13
+  - matplotlib>=3.6
+  - pip
+  - pip:
+      - nbstripout

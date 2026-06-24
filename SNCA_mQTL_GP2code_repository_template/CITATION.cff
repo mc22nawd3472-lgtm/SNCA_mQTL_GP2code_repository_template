@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "SNCA mQTL Candidate Variant Follow-up in GP2 Release 11"
+message: "If you use this repository, please cite the corresponding manuscript and this code repository."
+type: software
+authors:
+  - family-names: "GP2code contributors"
+    given-names: ""
+repository-code: "https://github.com/GP2code/SNCA-mQTL-followup-GP2"
+license: MIT
+version: "0.1.0"
+date-released: "2026-06-19"
+keywords:
+  - Parkinson disease
+  - SNCA
+  - mQTL
+  - GP2
+  - genetics
+  - imputed genotype data
